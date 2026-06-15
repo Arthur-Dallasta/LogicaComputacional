@@ -1,0 +1,87 @@
+================================================================
+  MOTOR LOGICO EM PYTHON
+  Logica para Computacao - UFN
+  Alunos: Arthur Moura Dallasta e Gustavo Rosso Kurkowski
+================================================================
+
+REQUISITOS
+----------
+  - Python 3.8 ou superior instalado
+  - Nenhuma biblioteca externa necessaria (usa apenas stdlib)
+
+COMO EXECUTAR
+-------------
+  1. Abra o terminal (Prompt de Comando ou PowerShell)
+  2. Navegue ate a pasta do projeto:
+  3. Execute o motor:
+       python motor_logico.py
+
+MENU PRINCIPAL
+--------------
+  1. Gerar tabela-verdade
+       Informe uma expressao logica e o programa exibe
+       a tabela-verdade completa.
+
+  2. Verificar equivalencia
+       Informe duas expressoes. O programa verifica se sao
+       logicamente equivalentes por tabela-verdade.
+
+  3. Motor de inferencia
+       Informe uma ou mais premissas e uma conclusao.
+       O motor verifica se o argumento e valido ou invalido.
+
+  4. Rodar 10 exercicios demo
+       Executa automaticamente os exercicios classicos de
+       equivalencia e inferencia com saida formatada.
+
+  0. Sair
+
+CONECTIVOS SUPORTADOS
+---------------------
+  Simbolo     Alternativa     Operacao
+  --------    -----------     --------
+  ~P          not P           Negacao
+  P & Q       P and Q         Conjuncao (E)
+  P | Q       P or Q          Disjuncao (OU)
+  P -> Q      (sem alt.)      Condicional (SE...ENTAO)
+  P <-> Q     (sem alt.)      Bicondicional (SE E SOMENTE SE)
+  ( )                         Parenteses para agrupamento
+
+EXEMPLOS DE EXPRESSOES VALIDAS
+-------------------------------
+  ~P
+  P & Q
+  P | Q
+  ~(P & Q)
+  P -> Q
+  ~Q -> ~P
+  (P | Q) & (P | R)
+  A -> (B -> C)
+  P | (P & Q)
+
+EXEMPLO - TABELA-VERDADE
+-------------------------
+  Opcao: 1
+  Expressao: P -> Q
+  Resultado: tabela com colunas P, Q e P -> Q
+
+EXEMPLO - EQUIVALENCIA (De Morgan)
+------------------------------------
+  Opcao: 2
+  Expressao 1: ~(P & Q)
+  Expressao 2: ~P | ~Q
+  Resultado: tabela comparativa + veredito "EQUIVALENTES"
+
+EXEMPLO - INFERENCIA (Modus Ponens)
+-------------------------------------
+  Opcao: 3
+  Premissa 1: P -> Q
+  Premissa 2: P
+  (linha vazia para encerrar premissas)
+  Conclusao: Q
+  Resultado: tabela + veredito "Argumento VALIDO"
+
+RODAR OS 10 EXERCICIOS DA AVALIACAO
+--------------------------------------
+  python exercicios_aula.py
+
